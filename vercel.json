@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
+    { "source": "/terms-of-service", "destination": "/terms-of-service.html" },
+    { "source": "/cookie-policy", "destination": "/cookie-policy.html" },
+    { "source": "/delete-account", "destination": "/delete-account.html" },
+    { "source": "/help-center", "destination": "/help-center.html" },
+    { "source": "/contact", "destination": "/contact.html" },
+    { "source": "/status", "destination": "/status.html" }
+  ],
+  "redirects": [
+    { "source": "/terms", "destination": "/terms-of-service.html", "permanent": false },
+    { "source": "/privacy", "destination": "/privacy-policy.html", "permanent": false }
+  ]
+}
